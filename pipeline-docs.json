@@ -1,6 +1,6 @@
 {
   "repo": "schirmer-lab/metagear-pipeline",
-  "ref": "25b390f1e946bd508f0cc4182e0dea603b88d9b0",
+  "ref": "26.12",
   "sourceDir": "docs/workflows",
   "files": [
     "index.md",
