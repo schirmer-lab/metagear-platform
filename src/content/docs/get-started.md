@@ -52,7 +52,7 @@ Paired-end shotgun metagenomic reads. You want quality-controlled, taxonomically
 5. **Run a workflow**:
 
    ```bash
-   metagear qc_dna --input samples.csv
+   metagear qc --input samples.csv
    metagear microbial_profiles --input samples.csv
    ```
 

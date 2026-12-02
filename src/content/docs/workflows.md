@@ -18,7 +18,7 @@ from the same directory.
 | Workflow                                                                        | What it produces                                                              | Builds on        |
 | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---------------- |
 | [`download_databases`](/pipeline/workflows/download_databases)                  | Installs every reference database the others need                             | —                |
-| [`qc_dna`](/pipeline/workflows/qc_dna) / [`qc_rna`](/pipeline/workflows/qc_rna) | Trimmed, decontaminated reads and a QC report broken down by reference database | raw reads      |
+| [`qc`](/pipeline/workflows/qc)                                                  | Trimmed, decontaminated reads and a QC report broken down by reference database | raw reads      |
 | [`microbial_profiles`](/pipeline/workflows/microbial_profiles)                  | MetaPhlAn taxonomic and HUMAnN functional profiles                            | clean reads      |
 | [`genes`](/pipeline/workflows/genes)                                            | Assembly, gene and protein catalogs, abundance matrices                       | clean reads      |
 | [`virus`](/pipeline/workflows/virus)                                            | Viral and plasmid catalogs, annotation, host prediction, lifestyle calls      | clean reads      |

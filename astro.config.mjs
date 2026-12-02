@@ -198,8 +198,7 @@ export default defineConfig({
               items: [
                 { label: 'Overview', link: '/pipeline/workflows/' },
                 { label: 'download_databases', link: '/pipeline/workflows/download_databases/' },
-                { label: 'qc_dna', link: '/pipeline/workflows/qc_dna/' },
-                { label: 'qc_rna', link: '/pipeline/workflows/qc_rna/' },
+                { label: 'qc', link: '/pipeline/workflows/qc/' },
                 { label: 'microbial_profiles', link: '/pipeline/workflows/microbial_profiles/' },
                 { label: 'genes', link: '/pipeline/workflows/genes/' },
                 { label: 'virus', link: '/pipeline/workflows/virus/' },
