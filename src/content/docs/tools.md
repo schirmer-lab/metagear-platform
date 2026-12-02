@@ -47,11 +47,11 @@ curl -L https://get-metagear.schirmerlab.de | bash -s -- --pipeline 26.09.1
 metagear download_databases
 
 # Run workflows
-metagear qc_dna --input samples.csv
+metagear qc --input samples.csv
 metagear microbial_profiles --input samples.csv
 
 # Generate the launch script without executing it (useful for HPC)
-metagear qc_dna --input samples.csv -preview
+metagear qc --input samples.csv -preview
 ```
 
 Input samplesheet:

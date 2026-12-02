@@ -5,8 +5,7 @@
   "files": [
     "index.md",
     "download_databases.md",
-    "qc_dna.md",
-    "qc_rna.md",
+    "qc.md",
     "microbial_profiles.md",
     "genes.md",
     "virus.md",
